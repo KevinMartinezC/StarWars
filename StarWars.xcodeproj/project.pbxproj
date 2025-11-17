@@ -33,9 +33,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		2FDF36002ECB83DB00AAF828 /* StarWars */ = {
+		2FDF36002ECB83DB00AAF828 /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = StarWars;
+			path = App;
 			sourceTree = "<group>";
 		};
 		2FDF360E2ECB83DC00AAF828 /* StarWarsTests */ = {
@@ -81,7 +81,7 @@
 				2FC3ACBC2ECB906200AD3DD7 /* UIComponents */,
 				2FC3ACBB2ECB902B00AD3DD7 /* Networking */,
 				2FC3ACAE2ECB8E8100AD3DD7 /* Core */,
-				2FDF36002ECB83DB00AAF828 /* StarWars */,
+				2FDF36002ECB83DB00AAF828 /* App */,
 				2FDF360E2ECB83DC00AAF828 /* StarWarsTests */,
 				2FDF36182ECB83DC00AAF828 /* StarWarsUITests */,
 				2FDF35FF2ECB83DB00AAF828 /* Products */,
@@ -114,7 +114,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				2FDF36002ECB83DB00AAF828 /* StarWars */,
+				2FDF36002ECB83DB00AAF828 /* App */,
 			);
 			name = StarWars;
 			packageProductDependencies = (
