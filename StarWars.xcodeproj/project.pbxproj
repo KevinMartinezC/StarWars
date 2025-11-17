@@ -25,6 +25,8 @@
 
 /* Begin PBXFileReference section */
 		2FC3ACAE2ECB8E8100AD3DD7 /* Core */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Core; sourceTree = "<group>"; };
+		2FC3ACBB2ECB902B00AD3DD7 /* Networking */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Networking; sourceTree = "<group>"; };
+		2FC3ACBC2ECB906200AD3DD7 /* UIComponents */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = UIComponents; sourceTree = "<group>"; };
 		2FDF35FE2ECB83DB00AAF828 /* StarWars.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarWars.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2FDF360B2ECB83DC00AAF828 /* StarWarsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StarWarsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2FDF36152ECB83DC00AAF828 /* StarWarsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StarWarsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -76,6 +78,8 @@
 		2FDF35F52ECB83DB00AAF828 = {
 			isa = PBXGroup;
 			children = (
+				2FC3ACBC2ECB906200AD3DD7 /* UIComponents */,
+				2FC3ACBB2ECB902B00AD3DD7 /* Networking */,
 				2FC3ACAE2ECB8E8100AD3DD7 /* Core */,
 				2FDF36002ECB83DB00AAF828 /* StarWars */,
 				2FDF360E2ECB83DC00AAF828 /* StarWarsTests */,
